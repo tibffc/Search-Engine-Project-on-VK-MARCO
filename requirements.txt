@@ -1,0 +1,8 @@
+numpy
+pandas
+lightgbm==4.6.0
+PyStemmer==3.0.0
+transformers==4.57.3
+torch
+kagglehub
+matplotlib
